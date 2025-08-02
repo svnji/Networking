@@ -1,0 +1,389 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20B241852E3E78B30013AAA6 /* NetworkingExApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B241842E3E78B30013AAA6 /* NetworkingExApp.swift */; };
+		20B241872E3E78B30013AAA6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B241862E3E78B30013AAA6 /* ContentView.swift */; };
+		20B241892E3E78B50013AAA6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20B241882E3E78B50013AAA6 /* Assets.xcassets */; };
+		20B2418C2E3E78B50013AAA6 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20B2418B2E3E78B50013AAA6 /* Preview Assets.xcassets */; };
+		20BD53AE2E3E7A1700E712F0 /* APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53AD2E3E7A1700E712F0 /* APIConfiguration.swift */; };
+		20BD53B02E3E7A5700E712F0 /* DefultAPIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53AF2E3E7A5700E712F0 /* DefultAPIConfiguration.swift */; };
+		20BD53B22E3E7A9700E712F0 /* NetworkClint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53B12E3E7A9700E712F0 /* NetworkClint.swift */; };
+		20BD53B42E3E8DB600E712F0 /* APIResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53B32E3E8DB600E712F0 /* APIResponse.swift */; };
+		20BD53B62E3E8DF100E712F0 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53B52E3E8DF100E712F0 /* User.swift */; };
+		20BD53B82E3E8E2A00E712F0 /* UserAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53B72E3E8E2A00E712F0 /* UserAPI.swift */; };
+		20BD53BA2E3E9CCD00E712F0 /* UserListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53B92E3E9CCD00E712F0 /* UserListViewModel.swift */; };
+		20BD53BC2E3E9F6400E712F0 /* UserListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20BD53BB2E3E9F6400E712F0 /* UserListView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		20B241812E3E78B30013AAA6 /* NetworkingEx.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NetworkingEx.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20B241842E3E78B30013AAA6 /* NetworkingExApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkingExApp.swift; sourceTree = "<group>"; };
+		20B241862E3E78B30013AAA6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		20B241882E3E78B50013AAA6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20B2418B2E3E78B50013AAA6 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		20BD53AD2E3E7A1700E712F0 /* APIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfiguration.swift; sourceTree = "<group>"; };
+		20BD53AF2E3E7A5700E712F0 /* DefultAPIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefultAPIConfiguration.swift; sourceTree = "<group>"; };
+		20BD53B12E3E7A9700E712F0 /* NetworkClint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClint.swift; sourceTree = "<group>"; };
+		20BD53B32E3E8DB600E712F0 /* APIResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIResponse.swift; sourceTree = "<group>"; };
+		20BD53B52E3E8DF100E712F0 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		20BD53B72E3E8E2A00E712F0 /* UserAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserAPI.swift; sourceTree = "<group>"; };
+		20BD53B92E3E9CCD00E712F0 /* UserListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListViewModel.swift; sourceTree = "<group>"; };
+		20BD53BB2E3E9F6400E712F0 /* UserListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		20B2417E2E3E78B30013AAA6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20B241782E3E78B30013AAA6 = {
+			isa = PBXGroup;
+			children = (
+				20B241832E3E78B30013AAA6 /* NetworkingEx */,
+				20B241822E3E78B30013AAA6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		20B241822E3E78B30013AAA6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20B241812E3E78B30013AAA6 /* NetworkingEx.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		20B241832E3E78B30013AAA6 /* NetworkingEx */ = {
+			isa = PBXGroup;
+			children = (
+				20BD53AC2E3E79EE00E712F0 /* NetworkLayer */,
+				20B241842E3E78B30013AAA6 /* NetworkingExApp.swift */,
+				20B241862E3E78B30013AAA6 /* ContentView.swift */,
+				20B241882E3E78B50013AAA6 /* Assets.xcassets */,
+				20B2418A2E3E78B50013AAA6 /* Preview Content */,
+			);
+			path = NetworkingEx;
+			sourceTree = "<group>";
+		};
+		20B2418A2E3E78B50013AAA6 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				20B2418B2E3E78B50013AAA6 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		20BD53AC2E3E79EE00E712F0 /* NetworkLayer */ = {
+			isa = PBXGroup;
+			children = (
+				20BD53AD2E3E7A1700E712F0 /* APIConfiguration.swift */,
+				20BD53AF2E3E7A5700E712F0 /* DefultAPIConfiguration.swift */,
+				20BD53B12E3E7A9700E712F0 /* NetworkClint.swift */,
+				20BD53B32E3E8DB600E712F0 /* APIResponse.swift */,
+				20BD53B52E3E8DF100E712F0 /* User.swift */,
+				20BD53B72E3E8E2A00E712F0 /* UserAPI.swift */,
+				20BD53B92E3E9CCD00E712F0 /* UserListViewModel.swift */,
+				20BD53BB2E3E9F6400E712F0 /* UserListView.swift */,
+			);
+			path = NetworkLayer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20B241802E3E78B30013AAA6 /* NetworkingEx */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20B2418F2E3E78B50013AAA6 /* Build configuration list for PBXNativeTarget "NetworkingEx" */;
+			buildPhases = (
+				20B2417D2E3E78B30013AAA6 /* Sources */,
+				20B2417E2E3E78B30013AAA6 /* Frameworks */,
+				20B2417F2E3E78B30013AAA6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NetworkingEx;
+			productName = NetworkingEx;
+			productReference = 20B241812E3E78B30013AAA6 /* NetworkingEx.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		20B241792E3E78B30013AAA6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					20B241802E3E78B30013AAA6 = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 20B2417C2E3E78B30013AAA6 /* Build configuration list for PBXProject "NetworkingEx" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 20B241782E3E78B30013AAA6;
+			productRefGroup = 20B241822E3E78B30013AAA6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				20B241802E3E78B30013AAA6 /* NetworkingEx */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		20B2417F2E3E78B30013AAA6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20B2418C2E3E78B50013AAA6 /* Preview Assets.xcassets in Resources */,
+				20B241892E3E78B50013AAA6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		20B2417D2E3E78B30013AAA6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20B241872E3E78B30013AAA6 /* ContentView.swift in Sources */,
+				20BD53BC2E3E9F6400E712F0 /* UserListView.swift in Sources */,
+				20BD53B82E3E8E2A00E712F0 /* UserAPI.swift in Sources */,
+				20BD53B02E3E7A5700E712F0 /* DefultAPIConfiguration.swift in Sources */,
+				20BD53B42E3E8DB600E712F0 /* APIResponse.swift in Sources */,
+				20BD53BA2E3E9CCD00E712F0 /* UserListViewModel.swift in Sources */,
+				20BD53AE2E3E7A1700E712F0 /* APIConfiguration.swift in Sources */,
+				20B241852E3E78B30013AAA6 /* NetworkingExApp.swift in Sources */,
+				20BD53B22E3E7A9700E712F0 /* NetworkClint.swift in Sources */,
+				20BD53B62E3E8DF100E712F0 /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		20B2418D2E3E78B50013AAA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		20B2418E2E3E78B50013AAA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		20B241902E3E78B50013AAA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NetworkingEx/Preview Content\"";
+				DEVELOPMENT_TEAM = DN4966W9VT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.svnji.NetworkingEx;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20B241912E3E78B50013AAA6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"NetworkingEx/Preview Content\"";
+				DEVELOPMENT_TEAM = DN4966W9VT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.svnji.NetworkingEx;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20B2417C2E3E78B30013AAA6 /* Build configuration list for PBXProject "NetworkingEx" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20B2418D2E3E78B50013AAA6 /* Debug */,
+				20B2418E2E3E78B50013AAA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20B2418F2E3E78B50013AAA6 /* Build configuration list for PBXNativeTarget "NetworkingEx" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20B241902E3E78B50013AAA6 /* Debug */,
+				20B241912E3E78B50013AAA6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 20B241792E3E78B30013AAA6 /* Project object */;
+}
